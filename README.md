@@ -86,7 +86,7 @@ Os ajustes do escritório ficam em `telas.local.json`, que fica fora do git e so
 
 ## Segurança e LGPD
 
-Este repositório é **privado**, mas dado de cliente não entra nele. Por isso:
+Este repositório é **público**. Por isso:
 - **Nunca** subir `.env`, sessões, cookies, certificados, `telas.local.json` ou `.dados/`
 - **Nunca** subir dados de clientes. O `mapear` mascara CPF, números, datas e e-mails antes de salvar
 - Tudo isso já está no `.gitignore`. Confira com `git status` antes de cada commit

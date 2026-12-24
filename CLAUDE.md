@@ -9,7 +9,7 @@ do cliente, gera o resumo do dia e envia o lote ao sistema do escritorio (`SISTE
 Escritorio: previdenciario (salario-maternidade, BPC, aposentadorias,
 auxilio por incapacidade, etc.). Quem opera: Dra. Elaine e equipe.
 
-Este repositorio e **privado**, e mesmo assim nao recebe dado de cliente. Leia o `README.md` para a visao completa e `docs/MAPA_TELAS.md` para a
+Este repositorio e **publico**: dado de cliente nunca entra nele. Leia o `README.md` para a visao completa e `docs/MAPA_TELAS.md` para a
 sessao de mapeamento das telas.
 
 ## Regra de ouro
@@ -72,7 +72,7 @@ Passos:
 `sumiram[]`. O sistema faz upsert por protocolo. Se `SISTEMA_URL` estiver vazio, o lote so e gravado em
 `saida/`. Nunca enviar lote vazio: `diario` aborta quando nenhum requerimento e lido.
 
-## LGPD (vale tambem em repo privado)
+## LGPD (repo publico)
 
 - **Nunca** commitar: `.env`, `.sessao/`, `.dados/`, `saida/` (exceto `.gitkeep`), `telas.local.json`,
   `logs/`, PDFs, planilhas, cookies, certificados, tokens, dados de cliente.

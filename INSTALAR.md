@@ -148,4 +148,4 @@ Avisos (linhas AVISO) nao impedem o funcionamento, mas merecem conferencia.
 
 - O `.env`, a sessao, o `.sessao\`, `.dados\` e `telas.local.json` **nunca** vao para o Git
 - Nao envie dados de clientes por e-mail ou WhatsApp como parte da instalacao
-- Dado de cliente nunca vai para o Git: confira `git status` antes de qualquer commit
+- Este repositorio e publico: confira `git status` antes de qualquer commit
